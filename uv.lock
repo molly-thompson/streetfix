@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.14.*"
 
 [[package]]
@@ -147,11 +147,11 @@ wheels = [
 
 [[package]]
 name = "coloraide"
-version = "8.16"
+version = "8.17"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/b9/0e/8143448596675699935f7bb51298358408a343c172f093fc869dcd0f7052/coloraide-8.16.tar.gz", hash = "sha256:3cb9fcf716c99841ae0b88e619544cfb50da36c83a6fdccbe204262c1053523f", size = 22348382, upload-time = "2026-11-16T02:42:14.542Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/14/c9/02636535378b7d9d7619634282878b2f6e99f726cbfd2f3dd8e0f7732fe7/coloraide-8.17.tar.gz", hash = "sha256:1adc95cd2d16e9055672059d2e1fe06affb2492f4105c4ab9188b1becfa8e67b", size = 22525686, upload-time = "2026-11-23T15:51:08.191Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/97/1c29840eaa2cb0dad7db4028bd2cdf372ccdb6bb3beaf9453ca248af5d9f/coloraide-8.16-py3-none-any.whl", hash = "sha256:55674f80c3fea2e83cd88f9b6deb0bb34320124f51c98a0d6fd7096e3dac0dcb", size = 354715, upload-time = "2026-11-16T02:42:12.436Z" },
+    { url = "https://files.pythonhosted.org/packages/d5/f9/c0ee132761276a4bb6e46c129a24df6964c911d7ad360a13911a7761ad0e/coloraide-8.17-py3-none-any.whl", hash = "sha256:91d018b6a54affc1728e08803058eed90fed9890315222c4e6a918cf98a97fb7", size = 385782, upload-time = "2026-11-23T15:51:06.538Z" },
 ]
 
 [[package]]
